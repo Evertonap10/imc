@@ -155,8 +155,7 @@ function inserirResultado(faixa,resultado){
   const paragrafo = document.querySelector('#paragrafo')
 
 paragrafo.innerText = ""
-
- paragrafo.innerText = `o paciente tem um IMC de; ${resultado} e está com ${faixa}`
+ paragrafo.innerText = `o paciente ${dados.nome} tem um IMC de; ${resultado} e está com ${faixa}`
 
 
 
